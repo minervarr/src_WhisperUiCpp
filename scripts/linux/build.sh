@@ -24,7 +24,7 @@
 #     2) Debug
 #
 # Release: only whisper_destilado, whisper_destilado_cli (whisper_tests and the
-#   Debug-only whisper_ui_capture are built from the sibling test_WhisperUiCpp).
+#   Debug-only whisper_ui_capture are built from the sibling test-whisper-ui).
 # Debug: everything, LTO off, debug info on, no optimization -- for stepping
 #   through the app. GPU inference is unaffected by WHISPER_ARCH_LEVEL either
 #   way -- it always runs through Vulkan; the level only changes ggml's CPU
@@ -335,7 +335,7 @@ echo
 echo "Done. Binaries in $BUILD_DIR/:"
 echo "  whisper_destilado       (GUI, Wayland)"
 echo "  whisper_destilado_cli   (headless CLI)"
-echo "  (unit tests + whisper_ui_capture: build the sibling test_WhisperUiCpp)"
+echo "  (unit tests + whisper_ui_capture: build the sibling test-whisper-ui)"
 if [[ "$EMBED" -eq 1 ]]; then
     echo "Model: EMBEDDED in each binary (WHISPER_EMBED_MODEL=ON) -- they work with no models/ folder."
 else

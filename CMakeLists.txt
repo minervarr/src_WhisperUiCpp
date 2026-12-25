@@ -2,12 +2,12 @@ cmake_minimum_required(VERSION 3.22)
 project(whisper_destilado LANGUAGES C CXX)
 
 # ---- Shared first-party libraries (T30): ONE checkout of each, next to the apps, never a per-app copy.
-# They are SIBLING repositories of this one (src_VkCanvasLbLaw, src_VulkanFontEngine, src_VkCompute).
+# They are SIBLING repositories of this one (src-vulkan-canvas-engine, src-vulkan-font-engine, src-vulkan-compute-engine).
 # Override any of them with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=... -DVKC_DIR=...
 get_filename_component(MINERVARR_ROOT "${CMAKE_CURRENT_LIST_DIR}/.." ABSOLUTE)
-set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src_VkCanvasLbLaw"    CACHE PATH "src_VkCanvasLbLaw checkout (shared)")
-set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src_VulkanFontEngine" CACHE PATH "src_VulkanFontEngine checkout (shared)")
-set(VKC_DIR         "${MINERVARR_ROOT}/src_VkCompute"        CACHE PATH "src_VkCompute checkout (shared, optional)")
+set(VK_CANVAS_DIR   "${MINERVARR_ROOT}/src-vulkan-canvas-engine"    CACHE PATH "src-vulkan-canvas-engine checkout (shared)")
+set(FONT_ENGINE_DIR "${MINERVARR_ROOT}/src-vulkan-font-engine" CACHE PATH "src-vulkan-font-engine checkout (shared)")
+set(VKC_DIR         "${MINERVARR_ROOT}/src-vulkan-compute-engine"        CACHE PATH "src-vulkan-compute-engine checkout (shared, optional)")
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -113,7 +113,7 @@ add_subdirectory(third_party/soxr)
 # -----------------------------------------------------------------------------
 # The engine's desktop build is its root CMakeLists.txt (scripts/<os> are now
 # thin launchers). We only want the capture backends, not the FLAC/MP3/DSD
-# decoders (the smoke-test tools now live in test_AudioEngine).
+# decoders (the smoke-test tools now live in test-audio-engine).
 set(AUDIO_ENGINE_BUILD_DECODERS OFF CACHE BOOL "" FORCE)
 add_subdirectory(first_party/audio_engine ae_engine)
 
@@ -280,7 +280,7 @@ endif()
 
 # -----------------------------------------------------------------------------
 # tests: whisper_tests (ctest) and the debug-only whisper_ui_capture live in the
-# sibling repository test_WhisperUiCpp, which adds this directory as a subproject.
+# sibling repository test-whisper-ui, which adds this directory as a subproject.
 # -----------------------------------------------------------------------------
 
 # -----------------------------------------------------------------------------

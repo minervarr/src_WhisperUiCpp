@@ -1,0 +1,3 @@
+// Application manifest (DPI awareness, UTF-8 code page). The old dialog
+// resources are gone — the UI is drawn by vk_canvas now.
+1 24 "app.manifest"

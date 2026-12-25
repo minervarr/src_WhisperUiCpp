@@ -1,0 +1,12 @@
+[submodule "third_party/whisper.cpp"]
+	path = third_party/whisper.cpp
+	url = https://github.com/ggml-org/whisper.cpp.git
+[submodule "third_party/soxr"]
+	path = third_party/soxr
+	url = https://github.com/chirlu/soxr
+[submodule "assets/fonts"]
+	path = assets/fonts
+	url = https://github.com/minervarr/fonts
+[submodule "first_party/audio_engine"]
+	path = first_party/audio_engine
+	url = https://github.com/minervarr/src_AudioEngine.git

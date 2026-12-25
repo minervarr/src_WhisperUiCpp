@@ -10,3 +10,6 @@
 [submodule "first_party/audio_engine"]
 	path = first_party/audio_engine
 	url = https://github.com/minervarr/src-audio-engine.git
+[submodule "android"]
+	path = android
+	url = https://github.com/minervarr/src-android-whisper-ui.git

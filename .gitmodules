@@ -9,7 +9,7 @@
 	url = https://github.com/minervarr/assets-fonts
 [submodule "first_party/audio_engine"]
 	path = first_party/audio_engine
-	url = https://github.com/minervarr/src-audio-engine.git
+	url = https://github.com/minervarr/src_AudioEngine.git
 [submodule "android"]
 	path = android
-	url = https://github.com/minervarr/src-android-whisper-ui.git
+	url = https://github.com/minervarr/src_android_WhisperUi.git
